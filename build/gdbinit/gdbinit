@@ -1,0 +1,2 @@
+source E:/ESP_IDF/backlight_ESP_IDF/build/gdbinit/symbols
+source E:/ESP_IDF/backlight_ESP_IDF/build/gdbinit/connect

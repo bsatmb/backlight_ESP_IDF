@@ -1,0 +1,3 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Users\bistm\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG='e:\ESP_IDF\backlight_ESP_IDF\sdkconfig' -DCCACHE_ENABLE=1 E:\ESP_IDF\backlight_ESP_IDF
+CMake Error: The current CMakeCache.txt directory E:/ESP_IDF/backlight_ESP_IDF/build/CMakeCache.txt is different than the directory e:/ESP_IDF/my_OTA/build where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt
+CMake Error: The source "E:/ESP_IDF/backlight_ESP_IDF/CMakeLists.txt" does not match the source "E:/ESP_IDF/my_OTA/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.

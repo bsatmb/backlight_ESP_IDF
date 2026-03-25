@@ -1,0 +1,1 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Users\bistm\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG='e:\ESP_IDF\backlight_ESP_IDF\sdkconfig' -DCCACHE_ENABLE=1 E:\ESP_IDF\backlight_ESP_IDF
